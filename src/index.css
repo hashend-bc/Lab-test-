@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --background: 220 20% 6%;
+    --foreground: 210 20% 92%;
+
+    --card: 220 18% 10%;
+    --card-foreground: 210 20% 92%;
+
+    --popover: 220 18% 10%;
+    --popover-foreground: 210 20% 92%;
+
+    --primary: 158 64% 52%;
+    --primary-foreground: 220 20% 6%;
+
+    --secondary: 220 16% 16%;
+    --secondary-foreground: 210 20% 82%;
+
+    --muted: 220 14% 14%;
+    --muted-foreground: 215 12% 50%;
+
+    --accent: 158 64% 52%;
+    --accent-foreground: 220 20% 6%;
+
+    --destructive: 0 72% 56%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 16% 18%;
+    --input: 220 16% 18%;
+    --ring: 158 64% 52%;
+
+    --radius: 0.75rem;
+
+    --glow-primary: 158 64% 52%;
+    --glow-warn: 38 92% 56%;
+    --glow-danger: 0 72% 56%;
+
+    --sidebar-background: 220 18% 10%;
+    --sidebar-foreground: 210 20% 92%;
+    --sidebar-primary: 158 64% 52%;
+    --sidebar-primary-foreground: 220 20% 6%;
+    --sidebar-accent: 220 16% 16%;
+    --sidebar-accent-foreground: 210 20% 82%;
+    --sidebar-border: 220 16% 18%;
+    --sidebar-ring: 158 64% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@layer utilities {
+  .glow-primary {
+    box-shadow: 0 0 20px hsl(158 64% 52% / 0.15), 0 0 60px hsl(158 64% 52% / 0.05);
+  }
+  .glow-primary-strong {
+    box-shadow: 0 0 20px hsl(158 64% 52% / 0.3), 0 0 60px hsl(158 64% 52% / 0.1);
+  }
+  .glow-danger {
+    box-shadow: 0 0 20px hsl(0 72% 56% / 0.2), 0 0 60px hsl(0 72% 56% / 0.08);
+  }
+  .text-glow {
+    text-shadow: 0 0 12px hsl(158 64% 52% / 0.4);
+  }
+  .border-glow {
+    border-color: hsl(158 64% 52% / 0.3);
+  }
+  .bg-grid {
+    background-image: 
+      linear-gradient(hsl(220 16% 18% / 0.5) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(220 16% 18% / 0.5) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}
